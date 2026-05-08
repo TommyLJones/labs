@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Annotation profile for 07-circular-dependency-violations" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/springframework/boot/spring-boot-configuration-processor/4.0.6/spring-boot-configuration-processor-4.0.6.jar" />
+        </processorPath>
+        <module name="09-event-driven-communication" />
+        <module name="99-modulithic-marketplace" />
+        <module name="04-open-type-modules" />
+        <module name="07-circular-dependency-violations" />
+        <module name="06-module-boundary-violations" />
+        <module name="03-spring-modulith-intro" />
+        <module name="11-production-ready-features" />
+        <module name="12-documentation" />
+        <module name="02-package-by-feature" />
+        <module name="08-explicit-module-dependencies" />
+        <module name="05-named-interfaces" />
+        <module name="10-testing-modules-in-isolation" />
+        <module name="01-monolithic-marketplace" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="01-monolithic-marketplace" options="-parameters" />
+      <module name="02-package-by-feature" options="-parameters" />
+      <module name="03-spring-modulith-intro" options="-parameters" />
+      <module name="04-open-type-modules" options="-parameters" />
+      <module name="05-named-interfaces" options="-parameters" />
+      <module name="06-module-boundary-violations" options="-parameters" />
+      <module name="07-circular-dependency-violations" options="-parameters" />
+      <module name="08-explicit-module-dependencies" options="-parameters" />
+      <module name="09-event-driven-communication" options="-parameters" />
+      <module name="10-testing-modules-in-isolation" options="-parameters" />
+      <module name="11-production-ready-features" options="-parameters" />
+      <module name="12-documentation" options="-parameters" />
+      <module name="99-modulithic-marketplace" options="-parameters" />
+    </option>
+  </component>
+</project>

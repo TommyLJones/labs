@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/01-monolithic-marketplace/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-package-by-feature/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-spring-modulith-intro/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/04-open-type-modules/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05-named-interfaces/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06-module-boundary-violations/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07-circular-dependency-violations/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08-explicit-module-dependencies/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09-event-driven-communication/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/10-testing-modules-in-isolation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/11-production-ready-features/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/12-documentation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/99-modulithic-marketplace/src/main/java" charset="UTF-8" />
+  </component>
+</project>

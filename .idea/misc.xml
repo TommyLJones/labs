@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/12-documentation/pom.xml" />
+        <option value="$PROJECT_DIR$/05-named-interfaces/pom.xml" />
+        <option value="$PROJECT_DIR$/04-open-type-modules/pom.xml" />
+        <option value="$PROJECT_DIR$/02-package-by-feature/pom.xml" />
+        <option value="$PROJECT_DIR$/03-spring-modulith-intro/pom.xml" />
+        <option value="$PROJECT_DIR$/01-monolithic-marketplace/pom.xml" />
+        <option value="$PROJECT_DIR$/99-modulithic-marketplace/pom.xml" />
+        <option value="$PROJECT_DIR$/11-production-ready-features/pom.xml" />
+        <option value="$PROJECT_DIR$/06-module-boundary-violations/pom.xml" />
+        <option value="$PROJECT_DIR$/09-event-driven-communication/pom.xml" />
+        <option value="$PROJECT_DIR$/08-explicit-module-dependencies/pom.xml" />
+        <option value="$PROJECT_DIR$/10-testing-modules-in-isolation/pom.xml" />
+        <option value="$PROJECT_DIR$/07-circular-dependency-violations/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

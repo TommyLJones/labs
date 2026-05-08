@@ -1,0 +1,36 @@
+# HTTP Requests for Marketplace Application
+
+## Products API
+
+### Get all products
+GET http://localhost:8080/api/products
+
+### Get a product by code
+GET http://localhost:8080/api/products/1003
+
+## Orders API
+
+### Create a new order
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "customer": {
+    "name": "Tim Berners-Lee",
+    "email": "tim@w3.org",
+    "phone": "9811122288"
+  },
+  "deliveryAddress": "CERN, Geneva, Switzerland",
+  "item": {
+    "code": "1002",
+    "name": "Kindle Paperwhite",
+    "price": 139.99,
+    "quantity": 2
+  }
+}
+
+### Get all orders
+GET http://localhost:8080/api/orders
+
+### Get an order by order number
+GET http://localhost:8080/api/orders/4d54c584-1229-4171-9039-a8b02991797b
